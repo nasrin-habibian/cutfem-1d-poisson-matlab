@@ -27,3 +27,17 @@ run_all_tests;
 ```
 
 Only after that command completes without assertion failures should the MATLAB test suite be described as passed.
+## Automated Testing
+
+The project has been successfully tested using GNU Octave through GitHub Actions.
+
+The automated regression test suite covers:
+
+- Manufactured solution accuracy
+- Linear patch test
+- Matrix symmetry and positive definiteness
+- Robustness with respect to cut-boundary positions
+
+**Test status: All tests passed.**
+
+Note: Direct execution in MATLAB has not yet been independently verified.
