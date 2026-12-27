@@ -1,3 +1,4 @@
+![CutFEM Tests](https://github.com/nasrin-habibian/cutfem-1d-poisson-matlab/actions/workflows/octave-tests.yml/badge.svg)
 # A Minimal, Reproducible 1D CutFEM Solver for the Poisson Equation
 
 **MATLAB | P1 finite elements | Symmetric Nitsche method | Ghost-penalty stabilization**
