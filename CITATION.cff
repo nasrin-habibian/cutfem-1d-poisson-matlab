@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this educational implementation, please cite the CutFEM review below."
+title: "A Minimal, Reproducible 1D CutFEM Solver for the Poisson Equation"
+type: software
+abstract: "A MATLAB P1 CutFEM prototype for a one-dimensional Poisson problem using symmetric Nitsche boundary enforcement and derivative-jump ghost-penalty stabilization."
+license: MIT
+references:
+  - type: article
+    authors:
+      - family-names: Burman
+        given-names: Erik
+      - family-names: Hansbo
+        given-names: Peter
+      - family-names: Larson
+        given-names: Mats G.
+      - family-names: Zahedi
+        given-names: Sara
+    title: "Cut finite element methods"
+    journal: Acta Numerica
+    volume: 34
+    year: 2025
+    doi: 10.1017/S0962492925000017
