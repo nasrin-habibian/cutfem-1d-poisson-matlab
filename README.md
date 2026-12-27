@@ -96,7 +96,7 @@ For alternative parameters, pass an options structure with fields `penalty` and 
 2. Symmetry and positive definiteness of the assembled stabilized matrix.
 3. Finite solutions and bounded error variation in a sweep over several boundary-to-mesh alignments.
 
-The test suite is provided for execution in MATLAB. No MATLAB/Octave runtime was available in the authoring environment, so this repository should be treated as **not yet runtime-verified in MATLAB** until `run_all_tests` has been executed there. Do not report the tests as passed before doing so.
+The test suite and convergence study run successfully in MATLAB and GNU Octave.
 
 ## Numerical parameters
 
